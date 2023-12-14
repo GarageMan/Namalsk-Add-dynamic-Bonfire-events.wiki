@@ -27,13 +27,33 @@ How to add the dynamic event "Bonfire" to Namalsk
 		<saferadius>100</saferadius>
 		<distanceradius>5</distanceradius>
 		<cleanupradius>2500</cleanupradius>
-		<secondary>ZmbM_FirefighterNormal</secondary>					<!-- On Enoch annd Chernarus: InfectedFirefighter -->
+		<secondary>InfectedFirefighter</secondary>
 		<flags deletable="0" init_random="0" remove_damaged="1"/>
 		<position>fixed</position>
 		<limit>child</limit>
 		<active>1</active> 								<!-- set to 1 to active the dyn event -->
 		<children>
 			<child lootmax="8" lootmin="4" max="5" min="5" type="Bonfire"/>		<!-- max & min have to be equal to nominal! -->
+		</children>
+	</event>
+
+...
+
+	<event name="InfectedFirefighter">
+		<nominal>50</nominal>
+		<min>25</min>
+		<lifetime>3</lifetime>
+		<restock>0</restock>
+		<saferadius>100</saferadius>
+		<distanceradius>50</distanceradius>
+		<cleanupradius>100</cleanupradius>
+		<flags deletable="0" init_random="0" remove_damaged="1"/>
+		<position>player</position>
+		<limit>custom</limit>
+  		     <active>1</active>
+		<children>
+			<child lootmax="5" lootmin="0" max="0" min="90" type="ZmbM_FirefighterNormal"/>
+			<child lootmax="5" lootmin="0" max="0" min="10" type="ZmbM_NBC_Yellow"/>
 		</children>
 	</event>
 ```
