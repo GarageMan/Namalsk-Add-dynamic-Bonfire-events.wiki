@@ -12,6 +12,17 @@ How to add the dynamic event "Bonfire" to Namalsk
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
 	</type>
+
+	<type name="ZmbM_NBC_Yellow">
+		<nominal>0</nominal>
+		<lifetime>1800</lifetime>
+		<restock>0</restock>
+		<min>1</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+	</type>
 ```
 2. copy/paste StaticBonfire **events.xml** from Chernarus or Livonia/Enoch to Namalsk
 
